@@ -8,6 +8,4 @@
 
   龙虎榜出来了，竞价就被陈小群杀了，这大单砸下来，直接带崩了其他柚子，真有你的，亏了300W，该！！！
   
-  
-![0ccdbdb6-5fc7-45bc-9891-851b1ae773c4](https://github.com/shenxin-lin/lin_notes/assets/18564034/72606031-44d2-4e5d-97e4-204fc2963083)
-![a5ee30a9-55b8-4f5d-b91b-189c0dadc514](https://github.com/shenxin-lin/lin_notes/assets/18564034/eefec409-35af-42db-aa96-de9fc564b5e3)
+
